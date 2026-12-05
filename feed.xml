@@ -12,6 +12,16 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>AI Inside the Credit Union: A Safe Way Forward</title>
+    <itunes:summary>How credit unions can use AI assistants safely: NCUA and financial-services requirements, enterprise cloud versus on-premises deployment, documented adoption challenges, and a controlled email follow-up pilot. Two synthetic hosts; research checked December 5, 2026.</itunes:summary>
+    <description>How credit unions can use AI assistants safely: NCUA and financial-services requirements, enterprise cloud versus on-premises deployment, documented adoption challenges, and a controlled email follow-up pilot. Two synthetic hosts; research checked December 5, 2026.</description>
+    <enclosure url="https://samwise-everforward.github.io/forward-motion/audio/credit-union-ai-20261205.m4a" length="10112931" type="audio/x-m4a"/>
+    <guid isPermaLink="false">forward-motion-credit-union-ai-20261205</guid>
+    <pubDate>Sat, 05 Dec 2026 15:29:38 GMT</pubDate>
+    <itunes:duration>10:37</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>Building the Revenue Management Platform</title>
     <itunes:summary>A long-form working session on turning Derek's revenue-management dashboard into a real software platform: product workflow, GitHub, Claude Code and Claude Design, safe web-app design, tenant-scoped data, integrations, AI agents, and the first practical build sprint.</itunes:summary>
     <description>A long-form working session on turning Derek's revenue-management dashboard into a real software platform: product workflow, GitHub, Claude Code and Claude Design, safe web-app design, tenant-scoped data, integrations, AI agents, and the first practical build sprint.</description>
