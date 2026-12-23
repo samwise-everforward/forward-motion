@@ -1,21 +1,21 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
 <channel>
-  <title>Forward Motion — The Derek Edition</title>
+  <item><title>Data Centers S1 E2: A Walk Through a Data Center</title><description>Data Centers: From the Ground Up. Generic educational dialogue with Rex as Guide and Ara as Curious Developer. Examples are hypothetical.</description><guid isPermaLink="false">urn:uuid:fe8535cd-916e-5d6c-88fe-a238313aa484</guid><pubDate>Wed, 23 Dec 2026 06:36:21 GMT</pubDate><enclosure url="https://samwise-everforward.github.io/forward-motion/audio/data-centers-s1-e2-rex-ara.mp3" length="13044937" type="audio/mpeg" /><itunes:duration>00:18:07</itunes:duration><itunes:season>1</itunes:season><itunes:episode>2</itunes:episode><itunes:episodeType>full</itunes:episodeType></item><item><title>Data Centers S1 E1: What Actually Is a Data Center?</title><description>Data Centers: From the Ground Up. Generic educational dialogue with Rex as Guide and Ara as Curious Developer. Examples are hypothetical.</description><guid isPermaLink="false">urn:uuid:7c57d4b2-fc40-51a9-9f1e-784f2177eb81</guid><pubDate>Wed, 23 Dec 2026 06:36:20 GMT</pubDate><enclosure url="https://samwise-everforward.github.io/forward-motion/audio/data-centers-s1-e1-rex-ara.mp3" length="9660364" type="audio/mpeg" /><itunes:duration>00:13:25</itunes:duration><itunes:season>1</itunes:season><itunes:episode>1</itunes:episode><itunes:episodeType>full</itunes:episodeType></item><title>Forward Motion — The Derek Edition</title>
   <link>https://samwise-everforward.github.io/forward-motion/</link>
   <language>en-us</language>
   <itunes:author>Samwise</itunes:author>
   <description>A private, personalized podcast for Derek: practical moves and fresh news across revenue management, building your own thing, AI leverage, health, money, and family. Produce more than you put in.</description>
   <itunes:summary>A private, personalized podcast for Derek. Produce more than you put in.</itunes:summary>
   <itunes:owner><itunes:name>Derek Lynn</itunes:name><itunes:email>dlynn@nightly.cc</itunes:email></itunes:owner>
-  <itunes:image href="https://samwise-everforward.github.io/forward-motion/cover.png"/>
-  <itunes:category text="Education"/>
+  <itunes:image href="https://samwise-everforward.github.io/forward-motion/cover.png" />
+  <itunes:category text="Education" />
   <itunes:explicit>false</itunes:explicit>
   <item>
     <title>AI Inside the Credit Union: A Safe Way Forward</title>
     <itunes:summary>How credit unions can use AI assistants safely: NCUA and financial-services requirements, enterprise cloud versus on-premises deployment, documented adoption challenges, and a controlled email follow-up pilot. Two synthetic hosts; research checked December 5, 2026.</itunes:summary>
     <description>How credit unions can use AI assistants safely: NCUA and financial-services requirements, enterprise cloud versus on-premises deployment, documented adoption challenges, and a controlled email follow-up pilot. Two synthetic hosts; research checked December 5, 2026.</description>
-    <enclosure url="https://samwise-everforward.github.io/forward-motion/audio/credit-union-ai-20261205.m4a" length="10112931" type="audio/x-m4a"/>
+    <enclosure url="https://samwise-everforward.github.io/forward-motion/audio/credit-union-ai-20261205.m4a" length="10112931" type="audio/x-m4a" />
     <guid isPermaLink="false">forward-motion-credit-union-ai-20261205</guid>
     <pubDate>Sat, 05 Dec 2026 15:29:38 GMT</pubDate>
     <itunes:duration>10:37</itunes:duration>
@@ -25,7 +25,7 @@
     <title>Building the Revenue Management Platform</title>
     <itunes:summary>A long-form working session on turning Derek's revenue-management dashboard into a real software platform: product workflow, GitHub, Claude Code and Claude Design, safe web-app design, tenant-scoped data, integrations, AI agents, and the first practical build sprint.</itunes:summary>
     <description>A long-form working session on turning Derek's revenue-management dashboard into a real software platform: product workflow, GitHub, Claude Code and Claude Design, safe web-app design, tenant-scoped data, integrations, AI agents, and the first practical build sprint.</description>
-    <enclosure url="https://samwise-everforward.github.io/forward-motion/audio/rm-platform-build-episode-chatterbox-hosts-20260622.m4a" length="33993498" type="audio/x-m4a"/>
+    <enclosure url="https://samwise-everforward.github.io/forward-motion/audio/rm-platform-build-episode-chatterbox-hosts-20260622.m4a" length="33993498" type="audio/x-m4a" />
     <guid isPermaLink="false">forward-motion-rm-platform-20260622-chatterbox-hosts</guid>
     <pubDate>Mon, 22 Jun 2026 01:09:43 GMT</pubDate>
     <itunes:duration>35:41</itunes:duration>
@@ -35,7 +35,7 @@
     <title>Ep. 2 — The Derek Edition</title>
     <itunes:summary>Six parts: revenue-management triage, building your own product, AI as leverage, the health protocol (with this month's retatrutide Phase 3 news), money and structure for the 1099 to W-2 shift, and the Texas why.</itunes:summary>
     <description>Six parts: revenue-management triage, building your own product, AI as leverage, the health protocol (with this month's retatrutide Phase 3 news), money and structure for the 1099 to W-2 shift, and the Texas why.</description>
-    <enclosure url="https://samwise-everforward.github.io/forward-motion/audio/ep2.m4a" length="22426715" type="audio/x-m4a"/>
+    <enclosure url="https://samwise-everforward.github.io/forward-motion/audio/ep2.m4a" length="22426715" type="audio/x-m4a" />
     <guid isPermaLink="false">forward-motion-ep2-20260619-fixed</guid>
     <pubDate>Fri, 19 Jun 2026 20:30:00 GMT</pubDate>
     <itunes:duration>23:28</itunes:duration>
